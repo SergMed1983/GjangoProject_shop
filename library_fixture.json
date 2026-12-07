@@ -1,0 +1,119 @@
+[
+{
+    "model": "library.author",
+    "pk": 1,
+    "fields": {
+        "first_name": "Лев",
+        "last_name": "Толстой",
+        "birth_date": null
+    }
+},
+{
+    "model": "library.author",
+    "pk": 3,
+    "fields": {
+        "first_name": "Михаил",
+        "last_name": "Лермонтов",
+        "birth_date": null
+    }
+},
+{
+    "model": "library.author",
+    "pk": 4,
+    "fields": {
+        "first_name": "Николай",
+        "last_name": "Гоголь",
+        "birth_date": null
+    }
+},
+{
+    "model": "library.author",
+    "pk": 5,
+    "fields": {
+        "first_name": "Лев",
+        "last_name": "Толстой",
+        "birth_date": "1828-09-09"
+    }
+},
+{
+    "model": "library.author",
+    "pk": 6,
+    "fields": {
+        "first_name": "Федор",
+        "last_name": "Достоевский",
+        "birth_date": "1821-11-11"
+    }
+},
+{
+    "model": "library.author",
+    "pk": 7,
+    "fields": {
+        "first_name": "Александр",
+        "last_name": "Пушкин",
+        "birth_date": "1799-06-06"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 1,
+    "fields": {
+        "title": "Война и мир",
+        "author": 1,
+        "publication_date": "1870-01-01"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 4,
+    "fields": {
+        "title": "Война и мир",
+        "author": 5,
+        "publication_date": "1869-01-01"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 5,
+    "fields": {
+        "title": "Анна Каренина",
+        "author": 5,
+        "publication_date": "1877-01-01"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 6,
+    "fields": {
+        "title": "Преступление и наказание",
+        "author": 6,
+        "publication_date": "1866-01-01"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 7,
+    "fields": {
+        "title": "Евгений Онегин",
+        "author": 7,
+        "publication_date": "1833-01-01"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 8,
+    "fields": {
+        "title": "Капитанская дочка",
+        "author": 7,
+        "publication_date": "1836-01-01"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 9,
+    "fields": {
+        "title": "Пиковая дама",
+        "author": 7,
+        "publication_date": "1834-01-01"
+    }
+}
+]

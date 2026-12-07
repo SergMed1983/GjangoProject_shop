@@ -1,0 +1,44 @@
+[
+{
+    "model": "shop.category",
+    "pk": 1,
+    "fields": {
+        "name": "Электроника",
+        "description": "Гаджеты и техника"
+    }
+},
+{
+    "model": "shop.category",
+    "pk": 2,
+    "fields": {
+        "name": "Книги",
+        "description": "Печатные издания"
+    }
+},
+{
+    "model": "shop.product",
+    "pk": 1,
+    "fields": {
+        "name": "Смартфон",
+        "description": null,
+        "image": "",
+        "category": 1,
+        "price": "45000.00",
+        "created_at": "2026-12-07T22:35:12.519Z",
+        "updated_at": "2026-12-07T22:35:46.510Z"
+    }
+},
+{
+    "model": "shop.product",
+    "pk": 2,
+    "fields": {
+        "name": "Ноутбук",
+        "description": null,
+        "image": "",
+        "category": 1,
+        "price": "80000.00",
+        "created_at": "2026-12-07T22:35:12.522Z",
+        "updated_at": "2026-12-07T22:35:12.522Z"
+    }
+}
+]

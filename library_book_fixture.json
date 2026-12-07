@@ -1,0 +1,38 @@
+[
+{
+    "model": "library.book",
+    "pk": 1,
+    "fields": {
+        "title": "Война и мир",
+        "author": 1,
+        "publication_date": "1870-01-01"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 4,
+    "fields": {
+        "title": "Война и мир",
+        "author": 5,
+        "publication_date": "1869-01-01"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 5,
+    "fields": {
+        "title": "Анна Каренина",
+        "author": 5,
+        "publication_date": "1877-01-01"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 6,
+    "fields": {
+        "title": "Преступление и наказание",
+        "author": 6,
+        "publication_date": "1866-01-01"
+    }
+}
+]
